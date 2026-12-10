@@ -1,13 +1,56 @@
 # 08 多智能体系统
 
-多 Agent 可以按角色拆分任务，例如研究员先找证据、审核员再检查回答。角色边界和消息协议要明确；角色越多，通信成本、延迟和错误传播越高。
+## 什么时候值得拆
 
-入口：`MultiAgentTeam`。
+多 Agent 的价值来自**职责隔离**，而不是“用得多就高级”。合理的拆分条件：
 
-练习：增加一个“规划员”角色，并规定它只能输出结构化计划。
+- 不同角色需要不同的提示词、工具或权限；
+- 任务可以并行；
+- 需要独立审核（生成者与检查者分离）。
+
+如果只是把单 Agent 拆成两个，而它们共享同样的上下文和工具，通常只会增加成本。
+
+## 三种协作拓扑
+
+| 拓扑 | 结构 | 例子 |
+|---|---|---|
+| 顺序 | A 的输出是 B 的输入 | 研究员 → 审核员 |
+| 并行 | 多个角色同时处理子任务 | 前端 Agent + 后端 Agent |
+| 层级 | 协调者分配任务并汇总 | 主管 → 多个执行者 |
+
+## 本项目实现：顺序协作
+
+```python
+team = MultiAgentTeam(researcher=Agent(), reviewer=Agent())
+result = team.run(goal)
+# result = {"goal": ..., "draft": ..., "review": ...}
+```
+
+- 研究员产出草稿；
+- 审核员以“草稿是否有依据”作为新目标进行审查。
+
+这个设计刻意暴露一个问题：**审核员不会自动看到研究员的证据**，只看到草稿文本。这是多 Agent 的典型信息损耗，也是练习方向。
+
+## 多 Agent 的成本
+
+- 调用次数乘以角色数；
+- 上下文在不同角色间需要显式传递；
+- 错误会沿着链路放大；
+- 调试需要跨角色追踪。
+
+## 改进方向
+
+1. 显式消息协议（草稿里带 evidence_ids，审核员据此检查）；
+2. 共享只读知识库，而不是互相传文本；
+3. 设定角色边界，禁止越权。
+
+## 练习
+
+1. 增加一个“规划员”角色，只输出结构化计划。
+2. 让审核员拿到 `draft["evidence"]`，并据此判断证据是否支持结论。
 
 ## 原教程参考
 
-- 原文：[多智能体系统](https://www.runoob.com/ai-agent/multi-agent-system.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
+- 原文：[多智能体系统（Multi-Agent System）](https://www.runoob.com/ai-agent/multi-agent-system.html)
+- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
 - 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

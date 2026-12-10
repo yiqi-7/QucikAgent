@@ -1,10 +1,69 @@
 # 01 Python 实现 AI Agent
 
-从 Python 实现 Agent 时，先定义清晰的数据结构和替换边界，再接入模型。`Agent.run()` 展示最小闭环：输入检查 → 规划 → 检索 → 模型生成 → 记忆写入。
+## 先说清楚边界
 
-入口：`src/python_agent_lab/core.py` 的 `Agent` 和 `ModelProvider`。
+本章实现一个**教学 Agent**：结构完整、可测试、默认离线，但不追求生产可用。它存在的意义，是让“Agent = 循环 + 工具 + 状态 + 模型”这句话变成能跑、能改的代码。
 
-练习：实现一个返回固定 JSON 的 `ModelProvider`，替换 `DeterministicModel`。
+## 最小骨架
+
+```
+接收目标
+  → 输入守卫（Guardrails）
+  → 规划（Planner）
+  → 检索（RAGIndex）
+  → 组装消息（含证据）
+  → 调用模型（ModelProvider）
+  → 写回记忆（MemoryStore）
+  → 返回结构化结果
+```
+
+## 关键接口：ModelProvider
+
+```python
+class ModelProvider(Protocol):
+    def generate(self, messages: list[dict[str, str]],
+                 tools: list[dict[str, Any]]) -> str: ...
+```
+
+为什么要抽象这一层：
+
+- 单元测试可以用 `DeterministicModel`，不消耗额度；
+- 换供应商只改适配器；
+- 业务逻辑（规划、守卫、记忆）不依赖任何 SDK。
+
+本项目提供两个实现：`DeterministicModel`（离线 mock）与 `OpenAICompatibleModel`（真实接口）。
+
+## 结构化返回
+
+`Agent.run()` 返回字典而不是字符串：
+
+```python
+{
+  "session_id": ...,
+  "goal": ...,
+  "plan": [...],
+  "evidence": [...],
+  "answer": ...
+}
+```
+
+好处是每一步都可记录、可测试、可展示。生产系统会在此基础上加 trace id、耗时、token 用量。
+
+## 为什么先做“单轮”而不是循环
+
+单轮版本容易理解、容易测试。真正的多轮循环（含工具结果回填、停止条件）会在后续章节引入。先保证每一块正确，再把它们串成 loop。
+
+## 运行
+
+```powershell
+$env:PYTHONPATH = "src"
+python examples\run_demo.py
+```
+
+## 练习
+
+1. 写一个 `ModelProvider` 实现，返回固定 JSON 字符串，替换 `DeterministicModel`。
+2. 给 `run()` 增加 `latency_ms` 字段并写测试。
 
 ## 原教程配图
 
@@ -17,5 +76,5 @@
 ## 原教程参考
 
 - 原文：[Python 实现 AI Agent](https://www.runoob.com/ai-agent/python-ai-agent.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
+- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
 - 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

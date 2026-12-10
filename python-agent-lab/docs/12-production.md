@@ -1,13 +1,47 @@
 # 12 生产部署与工程化
 
-生产 Agent 需要配置管理、结构化日志、重试、超时、幂等、指标、追踪、限流和回滚。`RetryPolicy` 只示范瞬时故障重试，业务错误不能盲目重试。
+## 从 demo 到生产的差距
 
-入口：`Settings`、`JsonLogger`、`RetryPolicy`。
+| 维度 | demo | 生产 |
+|---|---|---|
+| 配置 | 常量/环境变量 | 配置中心 + 密钥管理 |
+| 日志 | print | 结构化日志 + trace id |
+| 失败处理 | 抛异常 | 区分可重试/不可重试 + 告警 |
+| 限流 | 无 | 按用户/租户限流 |
+| 成本 | 不关心 | token 预算、超时、熔断 |
+| 发布 | 直接改 | 灰度、回滚、版本化提示词 |
 
-练习：给每次 run 增加 trace_id，并记录模型、工具和检索耗时。
+## 可观测性三件套
+
+1. **日志**：每次 run 一条结构化记录（session、模型、耗时、工具调用、token）；
+2. **指标**：成功率、延迟分位数、工具错误率、成本；
+3. **追踪**：跨步骤的 trace，能复现一次失败。
+
+本项目提供 `JsonLogger` 与 `RetryPolicy` 作为最小骨架。
+
+## 超时与预算
+
+每层都要有上限：单次模型调用超时、单次工具调用超时、整个任务超时、token 预算。没有预算的系统会被一次异常请求拖垮。
+
+## 幂等与副作用
+
+写操作要幂等键。重试前先确认上一次是否已生效。删除、支付、发消息这类动作应默认要求人工确认。
+
+## 部署形态
+
+| 形态 | 适用 |
+|---|---|
+| 同步 API | 短任务、低延迟 |
+| 异步任务队列 | 长任务、可中断 |
+| 后台 Agent 服务 | 持续任务、定时触发 |
+
+## 练习
+
+1. 给每次 `run()` 增加 `trace_id`，记录模型耗时与工具耗时。
+2. 设计一个灰度方案：新提示词只在 5% 流量生效，并可回滚。
 
 ## 原教程参考
 
-- 原文：[生产部署与工程化](https://www.runoob.com/ai-agent/production-deployment.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
+- 原文：[AI Agent 生产部署与工程化](https://www.runoob.com/ai-agent/production-deployment.html)
+- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
 - 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
