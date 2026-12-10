@@ -1378,9 +1378,9 @@ class MemoryLifecycleManager:
 
 ---
 
-![配图1](../../assets/images/img-21.svg)
-![配图2](../../assets/images/img-22.svg)
-![配图3](../../assets/images/img-23.svg)
+![配图1](../assets/images/img-21.svg)
+![配图2](../assets/images/img-22.svg)
+![配图3](../assets/images/img-23.svg)
 
 # 延伸阅读：学习笔记
 

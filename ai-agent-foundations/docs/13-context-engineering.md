@@ -254,7 +254,7 @@ Agent 上下文由以下几个层次构成：
 
 ---
 
-![配图1](../../assets/images/img-31.png)
+![配图1](../assets/images/img-31.png)
 
 # 延伸阅读：学习笔记
 

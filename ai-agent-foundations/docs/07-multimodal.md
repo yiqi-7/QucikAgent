@@ -458,7 +458,7 @@ pip install openai
 在 multimodal-demo 目录下上传一张图片 cat-cartoon.webp，图片如下（可以右击保存下来测试）：
 
 [
-](../../assets/images/agent-68.png)
+](../assets/images/agent-68.png)
 
 ### 8.2 编写调用代码
 
@@ -821,8 +821,8 @@ if __name__ == "__main__":
 
 ---
 
-![配图1](../../assets/images/img-34.png)
-![配图2](../../assets/images/img-36.png)
+![配图1](../assets/images/img-34.png)
+![配图2](../assets/images/img-36.png)
 
 # 延伸阅读：学习笔记
 

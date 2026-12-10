@@ -770,8 +770,8 @@ AI Agent 的工作原理可以概括为：接收任务、分析任务、选择�
 
 ---
 
-![配图1](../../assets/images/img-09.png)
-![配图2](../../assets/images/img-20.png)
+![配图1](../assets/images/img-09.png)
+![配图2](../assets/images/img-20.png)
 
 # 延伸阅读：学习笔记
 

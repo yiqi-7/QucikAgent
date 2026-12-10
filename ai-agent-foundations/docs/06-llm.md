@@ -1028,12 +1028,12 @@ if __name__ == '__main__':
 
 ---
 
-![配图1](../../assets/images/img-29.png)
-![配图2](../../assets/images/img-25.png)
-![配图3](../../assets/images/img-26.png)
-![配图4](../../assets/images/img-01.png)
-![配图5](../../assets/images/img-03.png)
-![配图6](../../assets/images/img-02.png)
+![配图1](../assets/images/img-29.png)
+![配图2](../assets/images/img-25.png)
+![配图3](../assets/images/img-26.png)
+![配图4](../assets/images/img-01.png)
+![配图5](../assets/images/img-03.png)
+![配图6](../assets/images/img-02.png)
 
 # 延伸阅读：学习笔记
 

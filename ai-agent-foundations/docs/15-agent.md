@@ -967,8 +967,8 @@ if __name__ == "__main__":
 
 ---
 
-![配图1](../../assets/images/img-04.png)
-![配图2](../../assets/images/img-13.png)
+![配图1](../assets/images/img-04.png)
+![配图2](../assets/images/img-13.png)
 
 # 延伸阅读：学习笔记
 

@@ -343,10 +343,10 @@ AI Agent 的价值不在于完全取代人工操作，而在于减少重复工�
 
 ---
 
-![配图1](../../assets/images/img-10.svg)
-![配图2](../../assets/images/img-11.svg)
-![配图3](../../assets/images/img-12.svg)
-![配图4](../../assets/images/img-07.png)
+![配图1](../assets/images/img-10.svg)
+![配图2](../assets/images/img-11.svg)
+![配图3](../assets/images/img-12.svg)
+![配图4](../assets/images/img-07.png)
 
 # 延伸阅读：学习笔记
 

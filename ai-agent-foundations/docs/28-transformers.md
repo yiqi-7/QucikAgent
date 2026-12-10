@@ -1230,7 +1230,7 @@ model = get_peft_model(model, config)
 
 ---
 
-![配图1](../../assets/images/img-33.png)
+![配图1](../assets/images/img-33.png)
 
 # 延伸阅读：学习笔记
 

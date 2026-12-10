@@ -605,7 +605,7 @@ Agent 规划与决策
 
 ---
 
-![配图1](../../assets/images/img-30.png)
+![配图1](../assets/images/img-30.png)
 
 # 延伸阅读：学习笔记
 

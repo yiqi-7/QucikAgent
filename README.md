@@ -50,8 +50,9 @@ key 只从环境变量读取，不写入仓库；`.env` 已在 `.gitignore` 中�
 QucikAgent/
 ├── README.md
 ├── AI_AGENT_LEARNING_PROJECTS.md      # 项目说明与学习指引
-├── assets/images/                     # 文档配图（本地保存，PNG，共 68 张）
+
 └── ai-agent-foundations/
+    ├── assets/images/                 # 文档配图（本地保存）
     ├── docs/                          # 01–14 理论，15–28 工程实践
     ├── src/agent_foundations/
     │   ├── core.py                    # Token 预算、Prompt 模板、规划、检索、工具

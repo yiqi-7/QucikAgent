@@ -1509,12 +1509,12 @@ System: 你是一位……
 
 ---
 
-![配图1](../../assets/images/img-14.png)
-![配图2](../../assets/images/img-15.svg)
-![配图3](../../assets/images/img-16.svg)
-![配图4](../../assets/images/img-17.svg)
-![配图5](../../assets/images/img-18.svg)
-![配图6](../../assets/images/img-19.svg)
+![配图1](../assets/images/img-14.png)
+![配图2](../assets/images/img-15.svg)
+![配图3](../assets/images/img-16.svg)
+![配图4](../assets/images/img-17.svg)
+![配图5](../assets/images/img-18.svg)
+![配图6](../assets/images/img-19.svg)
 
 # 延伸阅读：学习笔记
 

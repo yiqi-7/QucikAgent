@@ -919,7 +919,7 @@ DAG 定义了流程骨架，但每个节点内部仍然可以是 Agent 调用。
 
 ---
 
-![配图1](../../assets/images/img-32.png)
+![配图1](../assets/images/img-32.png)
 
 # 延伸阅读：学习笔记
 

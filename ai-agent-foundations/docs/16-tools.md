@@ -944,8 +944,8 @@ print(response)
 
 ---
 
-![配图1](../../assets/images/img-28.png)
-![配图2](../../assets/images/img-27.png)
+![配图1](../assets/images/img-28.png)
+![配图2](../assets/images/img-27.png)
 
 # 延伸阅读：学习笔记
 

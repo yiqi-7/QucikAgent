@@ -520,9 +520,9 @@ AI Agent 并不是单独依靠一个大语言模型完成全部工作，而是�
 
 ---
 
-![配图1](../../assets/images/img-06.png)
-![配图2](../../assets/images/img-05.png)
-![配图3](../../assets/images/img-08.png)
+![配图1](../assets/images/img-06.png)
+![配图2](../assets/images/img-05.png)
+![配图3](../assets/images/img-08.png)
 
 # 延伸阅读：学习笔记
 

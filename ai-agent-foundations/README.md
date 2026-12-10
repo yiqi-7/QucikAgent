@@ -98,7 +98,7 @@ ai-agent-foundations/
 
 每章文档 = 原文完整正文（保留小节、表格、代码块、配图）+ 文末「延伸阅读：学习笔记」。
 
-配图 68 张，保存在仓库根目录 `assets/images/`，全部为 PNG。
+配图保存在 `assets/images/`（25 张 PNG + 11 张 SVG）。
 
 ## 来源与边界
 
