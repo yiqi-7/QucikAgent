@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-agent-lab"
+version = "0.1.0"
+description = "Offline, testable Python AI Agent learning lab"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Learning Project" }]
+
+[project.scripts]
+python-agent-lab = "python_agent_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

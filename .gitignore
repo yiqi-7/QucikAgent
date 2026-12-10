@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# 缓存与构建产物
+.pytest_cache/
+.mypy_cache/
+.coverage
+dist/
+build/
+memory.json
+*.log
+
+# 其他本地学习工程（不入库）
+QuickOpenGL/
+opencv_cpp_quickstart/
+audio-video-learning-lab/
+robotics-engineering-lab/
+.jspace/
+_repo_check/
