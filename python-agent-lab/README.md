@@ -1,6 +1,6 @@
 # Python Agent Lab
 
-这是“Python 实现智能体”栏目的独立学习项目：从零实现一个可替换模型、可测试、默认离线的 Agent。项目不包含页面中的“智能体工具”整栏，也不要求 API Key。
+这是 AI Agent 的 Python 工程实践项目：从零实现一个可替换模型、可测试、默认离线的 Agent，不要求 API Key。
 
 ## 章节路线
 
@@ -78,4 +78,4 @@ git commit -m "feat: add Python agent learning lab"
 
 ## 来源
 
-章节范围参考 [菜鸟教程 AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html) 页面中的“Python 实现智能体”导航，文档和代码为面向学习的独立重写示例。
+章节脉络参考了公开的 AI Agent 学习资料，文档和代码为面向学习的独立重写示例。

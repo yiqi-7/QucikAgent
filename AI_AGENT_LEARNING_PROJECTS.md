@@ -1,13 +1,13 @@
 # 迁移说明
 
-本仓库把菜鸟教程 [AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html) 页面中除“智能体工具”外的两个栏目，整理为两个独立学习项目。
+本仓库围绕 AI Agent 的基础理论与 Python 工程实践，整理为两个独立学习项目。
 
-| 项目 | 对应栏目 | 说明 |
+| 项目 | 定位 | 说明 |
 |---|---|---|
-| [ai-agent-foundations](ai-agent-foundations/) | AI Agent 教程（14 章） | 概念与原理，配套离线教学 Agent |
-| [python-agent-lab](python-agent-lab/) | Python 实现智能体（14 章） | 工程实践，配套可运行 Agent 骨架 |
+| [ai-agent-foundations](ai-agent-foundations/) | 理论与概念（14 章） | 概念与原理，配套离线教学 Agent |
+| [python-agent-lab](python-agent-lab/) | 工程实践（14 章） | 工程实现，配套可运行 Agent 骨架 |
 
-“智能体工具”整栏（OpenClaw、Dify、n8n、LangChain、CrewAI、GraphRAG 等）不在本次范围。
+两个项目都聚焦“如何理解并动手实现一个 Agent”，不依赖任何特定的第三方工具平台或商业产品。
 
 ## 每章结构
 
@@ -15,7 +15,7 @@
 
 1. **核心概念**：该主题的定义、关键权衡与项目内代码入口；
 2. **练习**：最小改动实验；
-3. **原教程配图与参考**：原站配图链接、对应原文页面和栏目入口。
+3. **配图与参考**：示意图与相关页面链接。
 
 ## 学习顺序
 
@@ -55,4 +55,5 @@ key 只从环境变量读取，不写入仓库；`.env`、`.env.*` 已在 `.giti
 ## 许可与来源
 
 - 代码与文档为面向学习的重新组织与原创示例，采用 MIT License。
-- 原教程标题、章节划分与配图版权归菜鸟教程所有，仓库中仅以链接方式引用，未复制图片文件。
+- 章节脉络参考了公开的 AI Agent 学习资料，文档内容经过重新编写；相关配图以链接方式引用，未复制图片文件。
+- 若权利人认为引用方式不妥，可通过仓库 Issue 联系移除。

@@ -1,13 +1,13 @@
 # QucikAgent
 
-AI Agent 学习仓库：把菜鸟教程 [AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html) 中除“智能体工具”外的两个栏目，整理为可运行、可测试、可扩展的 Python 学习项目。
+AI Agent 学习仓库：围绕 AI Agent 的基础理论与 Python 工程实践，整理为可运行、可测试、可扩展的两个学习项目。
 
-| 项目 | 对应栏目 | 内容 |
+| 项目 | 定位 | 内容 |
 |---|---|---|
-| [ai-agent-foundations](ai-agent-foundations/) | AI Agent 教程 | 14 章理论与概念，配套离线教学 Agent |
-| [python-agent-lab](python-agent-lab/) | Python 实现智能体 | 14 章工程实践，配套可替换模型、工具、记忆、RAG、多 Agent |
+| [ai-agent-foundations](ai-agent-foundations/) | 理论与概念 | 14 章，配套离线教学 Agent |
+| [python-agent-lab](python-agent-lab/) | 工程实践 | 14 章，配套可替换模型、工具、记忆、RAG、多 Agent |
 
-页面中的“智能体工具”整栏（OpenClaw、Dify、n8n、LangChain、CrewAI 等）未收录。
+两个项目互相独立、各自可运行，也可以按顺序连起来学：先理解原理，再动手实现。
 
 ## 快速开始
 
@@ -44,7 +44,7 @@ key 只从环境变量读取，不写入仓库；`.env` 已在 `.gitignore` 中�
 1. 先读 `ai-agent-foundations`，理解 Agent、LLM、Token、提示词、推理规划、向量数据库、RAG、上下文工程和 Agent 架构。
 2. 再进入 `python-agent-lab`，按章节依次实现 Agent loop、工具调用、记忆、规划、RAG、多 Agent、评估安全和生产化。
 
-每章文档都包含核心概念、本项目代码入口、练习，以及原教程图片与原文出处链接。
+每章文档都包含核心概念、本项目代码入口、练习，以及参考配图与出处链接。
 
 ## 目录结构
 
@@ -67,7 +67,7 @@ QucikAgent/
 ## 说明
 
 - 文档与代码是面向学习的重新组织与原创示例，不是原网页的逐字复制。
-- 每章“原教程参考”中给出了对应原文页面和配图链接，便于对照阅读。
+- 每章文末的“参考”部分给出了相关页面和配图链接，便于对照阅读。
 - 两个项目均为教学骨架，默认 demo 使用确定性 mock，不等同于生产级 tokenizer、向量数据库或安全方案。
 
 ## 开源协议

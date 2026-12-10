@@ -1,8 +1,8 @@
 # AI Agent Foundations
 
-面向初学者的 AI Agent 基础学习项目，对应菜鸟教程 AI Agent 页面中“AI Agent 教程”栏目。项目把概念拆成短文档，并用一个**零依赖、可离线、确定性**的教学 Agent 串起来。
+面向初学者的 AI Agent 基础学习项目。项目把概念拆成短文档，并用一个**零依赖、可离线、确定性**的教学 Agent 串起来。
 
-> 本项目不包含页面中的“智能体工具”栏目；Python 工程实践请继续学习同级目录的 `python-agent-lab`。
+> Python 工程实践请继续学习同级目录的 `python-agent-lab`。
 
 ## 你会学到什么
 
@@ -76,4 +76,4 @@ git commit -m "feat: add AI agent foundations learning project"
 
 ## 来源与边界
 
-章节划分参考 [菜鸟教程 AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html) 的导航。这里的文章、代码和练习是为学习而重新编写的示例，不复制原站图片或页面排版。
+章节脉络参考了公开的 AI Agent 学习资料。这里的文章、代码和练习是为学习而重新编写的示例。
