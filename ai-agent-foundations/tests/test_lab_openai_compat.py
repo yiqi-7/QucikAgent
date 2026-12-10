@@ -7,13 +7,13 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from python_agent_lab.openai_compat import (
+from agent_foundations.lab.openai_compat import (
     APIConfigurationError,
     OpenAICompatibleConfig,
     OpenAICompatibleModel,
     build_model_from_env,
 )
-from python_agent_lab import DeterministicModel
+from agent_foundations.lab import DeterministicModel
 
 
 class FakeResponse:
@@ -56,7 +56,7 @@ class OpenAICompatTests(unittest.TestCase):
             captured["timeout"] = timeout
             return FakeResponse({"choices": [{"message": {"content": "来自 mock API"}}]})
 
-        with patch("python_agent_lab.openai_compat.urlopen", fake_urlopen):
+        with patch("agent_foundations.lab.openai_compat.urlopen", fake_urlopen):
             answer = model.generate([{"role": "user", "content": "你好"}], [{"name": "add", "description": "加法", "parameters": {"type": "object"}}])
         self.assertEqual(answer, "来自 mock API")
         self.assertEqual(captured["url"], "https://example.test/v1/chat/completions")

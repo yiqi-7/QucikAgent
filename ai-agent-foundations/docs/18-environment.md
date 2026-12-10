@@ -7,7 +7,7 @@
 - 可选虚拟环境隔离
 
 ```powershell
-cd python-agent-lab
+cd ai-agent-foundations
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 $env:PYTHONPATH = "src"
@@ -20,7 +20,7 @@ python examples\run_demo.py
 
 ```powershell
 pip install -e .
-python-agent-lab "问题"
+python -m agent_foundations.lab "问题"
 ```
 
 ## 配置项与来源

@@ -1,4 +1,6 @@
-"""离线 AI Agent 基础教学实现。"""
+"""AI Agent 学习项目：理论基础（本包）与 Python 工程实践（``lab`` 子包）。"""
+
+from __future__ import annotations
 
 from .openai_compat import (
     APIConfigurationError,

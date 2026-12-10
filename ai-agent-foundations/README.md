@@ -1,12 +1,17 @@
 # AI Agent Foundations
 
-面向初学者的 AI Agent 基础学习项目。项目把概念拆成短文档，并用一个**零依赖、可离线、确定性**的教学 Agent 串起来。
+一个仓库、两个学习板块，共 28 章：
 
-> Python 工程实践请继续学习同级目录的 `python-agent-lab`。
+| 板块 | 章节 | 内容 | 代码 |
+|---|---|---|---|
+| 理论基础 | 01–14 | Agent 概念、架构、LLM、多模态、提示词、Token、推理规划、向量数据库、RAG、上下文工程、Agent 架构 | `src/agent_foundations/` |
+| Python 工程实践 | 15–28 | 从零实现 Agent、工具调用、记忆、环境配置、问答、规划、RAG、多智能体、外部集成、多模态、评估安全、生产部署、垂直场景、Transformers | `src/agent_foundations/lab/` |
 
-## 你会学到什么
+## 章节索引
 
-| 顺序 | 主题 | 项目入口 |
+### 理论基础
+
+| # | 主题 | 文档 |
 |---|---|---|
 | 01 | Agent 简介 | `docs/01-intro.md` |
 | 02 | 核心组件 | `docs/02-components.md` |
@@ -23,57 +28,74 @@
 | 13 | Agent 上下文工程 | `docs/13-context-engineering.md` |
 | 14 | Agent 架构 | `docs/14-agent-architecture.md` |
 
+### Python 工程实践
+
+| # | 主题 | 文档 |
+|---|---|---|
+| 15 | Python 实现 AI Agent | `docs/15-agent.md` |
+| 16 | 工具调用 | `docs/16-tools.md` |
+| 17 | 记忆系统 | `docs/17-memory.md` |
+| 18 | Python 智能体环境配置 | `docs/18-environment.md` |
+| 19 | AI Agent 问答实例 | `docs/19-qa.md` |
+| 20 | 推理与规划 | `docs/20-planning.md` |
+| 21 | RAG 与知识检索 | `docs/21-rag.md` |
+| 22 | 多智能体系统 | `docs/22-multi-agent.md` |
+| 23 | 工具与外部集成 | `docs/23-integrations.md` |
+| 24 | 多模态 Agent | `docs/24-multimodal.md` |
+| 25 | 评估、安全与对齐 | `docs/25-evaluation-safety.md` |
+| 26 | 生产部署与工程化 | `docs/26-production.md` |
+| 27 | 垂直应用场景 | `docs/27-vertical-apps.md` |
+| 28 | Hugging Face Transformers | `docs/28-transformers.md` |
+
 ## 环境
 
 - Python 3.11+
 - 核心代码只使用标准库，无 API Key 也能离线运行
 - 设置 `AI_API_KEY`、`AI_BASE_URL`、`AI_MODEL` 后，CLI 会通过 OpenAI 兼容的 `/chat/completions` 调用真实模型
 - API key 只从环境变量读取，项目不保存 key；配置模板见 `.env.example`
-- 可选地用虚拟环境隔离依赖；本项目没有强制依赖
 
 ```powershell
 cd ai-agent-foundations
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 $env:PYTHONPATH = "src"
-python examples\run_demo.py
-python -m unittest discover -s tests
 
-# 可选：接入 OpenAI 兼容 API（PowerShell）；只在当前终端设置，不保存进仓库
-$env:AI_API_KEY = "你的 key"
-$env:AI_BASE_URL = "https://你的服务/v1"
-$env:AI_MODEL = "你的模型名"
+# 理论基础 demo
+python examples\run_demo.py
 python -m agent_foundations "请解释 RAG"
+
+# Python 工程实践 demo
+python examples\lab_demo.py
+python -m agent_foundations.lab "如何处理退款问题？"
+
+# 全部测试
+python -m unittest discover -s tests
 ```
 
-## Demo 做了什么
+## 代码结构
 
-`examples/run_demo.py` 会依次展示：
-
-1. 用字符近似计数计算 Token 预算；
-2. 用安全的 Prompt 模板生成任务；
-3. 用简单规划器把问题拆成步骤；
-4. 在内存向量索引中检索知识并拼装 RAG 上下文；
-5. 截断上下文，避免超过窗口；
-6. 通过工具接口执行一个白名单工具；
-7. 输出可复现的最终答案。
-
-源码入口是 [`src/agent_foundations/core.py`](src/agent_foundations/core.py)，命令行入口是 [`src/agent_foundations/cli.py`](src/agent_foundations/cli.py)。这些实现用于理解边界，不能替代生产级 tokenizer、向量数据库或模型 SDK。
-
-## 学习方式
-
-每章先读“核心概念”，再运行 demo，最后完成文档末尾的练习。建议每次只改一个变量：例如把 `max_tokens` 调小、增加一条知识、禁用一个工具，观察 Agent 的行为如何变化。
-
-## GitHub 建议
-
-项目已经带有 `.gitignore` 和 `pyproject.toml`，可直接作为独立仓库上传：
-
-```powershell
-git init
-git add .
-git commit -m "feat: add AI agent foundations learning project"
+```
+ai-agent-foundations/
+├── docs/                          # 28 章文档
+├── examples/
+│   ├── run_demo.py                # 理论基础示例
+│   └── lab_demo.py                # 工程实践示例
+├── src/agent_foundations/
+│   ├── core.py                    # Token 预算、Prompt 模板、规划、检索、工具
+│   ├── openai_compat.py           # OpenAI 兼容适配器（理论板块）
+│   ├── cli.py
+│   └── lab/                       # Python Agent 工程实践
+│       ├── core.py                # Agent、工具、记忆、RAG、多 Agent、重试
+│       ├── openai_compat.py       # 真实模型适配器
+│       ├── evaluation.py          # 离线评估
+│       ├── multimodal.py          # 多模态输入
+│       ├── config.py              # 环境配置
+│       └── cli.py
+└── tests/                         # 26 个单元测试
 ```
 
 ## 来源与边界
 
-章节脉络参考了公开的 AI Agent 学习资料。这里的文章、代码和练习是为学习而重新编写的示例。
+- 章节脉络参考了公开的 AI Agent 学习资料，文档为本项目重新组织的示例。
+- 代码是教学骨架，默认 demo 使用确定性 mock，不等同于生产级 tokenizer、向量数据库或安全方案。
+- 配图保存在仓库根目录 `assets/images/`。

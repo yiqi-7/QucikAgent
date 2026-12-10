@@ -40,7 +40,7 @@
 ## 本项目中的对应实现
 
 - `ai-agent-foundations`：单 Agent + 显式组件，适合逐步替换；
-- `python-agent-lab`：`Agent` 单循环 + `MultiAgentTeam`（研究员/审核员）顺序协作，演示“拆分”和“通信成本”两个事实。
+- `lab/` 子包：`Agent` 单循环 + `MultiAgentTeam`（研究员/审核员）顺序协作，演示“拆分”和“通信成本”两个事实。
 
 ## 练习
 

@@ -5,7 +5,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from python_agent_lab import (
+from agent_foundations.lab import (
     Agent,
     Chunk,
     DeterministicModel,

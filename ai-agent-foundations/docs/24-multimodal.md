@@ -40,7 +40,7 @@ MediaInput("img-001", "image/png", "s3://bucket/a.png", width=800, height=600)
 
 ## 本项目中的对应实现
 
-`src/python_agent_lab/multimodal.py` 的 `MediaInput.as_observation()` 输出结构化字典。它有意保持最小：不读取文件、不联网，只负责表示。
+`src/agent_foundations/lab/multimodal.py` 的 `MediaInput.as_observation()` 输出结构化字典。它有意保持最小：不读取文件、不联网，只负责表示。
 
 上层可以把这个 observation 拼进消息，交给支持多模态的 `ModelProvider`。
 

@@ -40,7 +40,7 @@
 
 ## 本项目中的对应实现
 
-理论项目中以文档为主；`python-agent-lab/src/python_agent_lab/multimodal.py` 的 `MediaInput` 提供了一个最小 observation 结构：`media_id`、`mime_type`、`uri`、宽高，并转成字典进入后续流程。
+理论项目中以文档为主；`src/agent_foundations/lab/multimodal.py` 的 `MediaInput` 提供了一个最小 observation 结构：`media_id`、`mime_type`、`uri`、宽高，并转成字典进入后续流程。
 
 ## 练习
 

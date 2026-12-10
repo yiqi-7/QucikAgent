@@ -1,4 +1,7 @@
-"""可离线运行的 Python Agent 学习实验室。"""
+"""Python Agent 工程实践：从零实现可替换模型、可测试、默认离线的 Agent。
+
+该子包原为独立项目 ``python-agent-lab``，现已合并进 ``agent_foundations``。
+"""
 
 from .config import Settings
 from .openai_compat import (

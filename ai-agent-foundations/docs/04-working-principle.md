@@ -59,7 +59,7 @@ ReAct 的典型轨迹：
 4. `self.model.generate()` 调用模型；
 5. 返回 `plan / hits / context / answer`，对应循环里的中间状态。
 
-真实多轮循环需要在上面的基础上加 while 和停止条件，`python-agent-lab` 的 `Agent.run()` 更接近这种结构。
+真实多轮循环需要在上面的基础上加 while 和停止条件，`lab/` 子包的 `Agent.run()` 更接近这种结构。
 
 ## 练习
 
