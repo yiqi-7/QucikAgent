@@ -50,7 +50,7 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Agent 架构 配图1](../../assets/images/agent-21.webp)
+![Agent 架构 配图1](../../assets/images/agent-21.png)
 
 ## 参考资料
 

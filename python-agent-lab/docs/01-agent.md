@@ -69,7 +69,7 @@ python examples\run_demo.py
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Python 实现 AI Agent 配图1](../../assets/images/agent-02.webp)
+![Python 实现 AI Agent 配图1](../../assets/images/agent-02.png)
 
 ![Python 实现 AI Agent 配图2](../../assets/images/agent-18.png)
 

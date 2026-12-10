@@ -71,7 +71,7 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 术语 配图1](../../assets/images/agent-05.webp)
+![AI Agent 术语 配图1](../../assets/images/agent-05.png)
 
 ## 参考资料
 

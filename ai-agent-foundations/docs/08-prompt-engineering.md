@@ -61,15 +61,15 @@ Agent 常需要模型输出可解析的内容。示例：
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![提示词工程 配图1](../../assets/images/agent-24.svg)
+![提示词工程 配图1](../../assets/images/agent-24.png)
 
-![提示词工程 配图2](../../assets/images/agent-25.svg)
+![提示词工程 配图2](../../assets/images/agent-25.png)
 
-![提示词工程 配图3](../../assets/images/agent-26.svg)
+![提示词工程 配图3](../../assets/images/agent-26.png)
 
-![提示词工程 配图4](../../assets/images/agent-27.svg)
+![提示词工程 配图4](../../assets/images/agent-27.png)
 
-![提示词工程 配图5](../../assets/images/agent-28.svg)
+![提示词工程 配图5](../../assets/images/agent-28.png)
 
 ## 参考资料
 

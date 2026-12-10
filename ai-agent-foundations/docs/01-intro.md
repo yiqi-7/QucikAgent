@@ -65,11 +65,11 @@ Agent = 模型（会想） + 状态（记得住） + 决策循环（会推进）
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 简介 配图1](../../assets/images/agent-11.svg)
+![AI Agent 简介 配图1](../../assets/images/agent-11.png)
 
-![AI Agent 简介 配图2](../../assets/images/agent-12.svg)
+![AI Agent 简介 配图2](../../assets/images/agent-12.png)
 
-![AI Agent 简介 配图3](../../assets/images/agent-16.svg)
+![AI Agent 简介 配图3](../../assets/images/agent-16.png)
 
 ![AI Agent 简介 配图4](../../assets/images/agent-08.png)
 

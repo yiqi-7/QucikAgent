@@ -51,9 +51,9 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![大模型多模态 配图1](../../assets/images/agent-04.webp)
+![大模型多模态 配图1](../../assets/images/agent-04.png)
 
-![大模型多模态 配图2](../../assets/images/agent-20.webp)
+![大模型多模态 配图2](../../assets/images/agent-20.png)
 
 ## 参考资料
 

@@ -55,11 +55,11 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![记忆系统 配图1](../../assets/images/agent-13.svg)
+![记忆系统 配图1](../../assets/images/agent-13.png)
 
-![记忆系统 配图2](../../assets/images/agent-14.svg)
+![记忆系统 配图2](../../assets/images/agent-14.png)
 
-![记忆系统 配图3](../../assets/images/agent-15.svg)
+![记忆系统 配图3](../../assets/images/agent-15.png)
 
 ## 参考资料
 

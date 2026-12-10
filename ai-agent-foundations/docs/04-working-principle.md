@@ -72,7 +72,7 @@ ReAct 的典型轨迹：
 
 ![AI Agent 工作原理 配图1](../../assets/images/agent-10.png)
 
-![AI Agent 工作原理 配图2](../../assets/images/agent-03.webp)
+![AI Agent 工作原理 配图2](../../assets/images/agent-03.png)
 
 ## 参考资料
 

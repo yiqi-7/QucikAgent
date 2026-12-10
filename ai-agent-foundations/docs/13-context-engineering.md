@@ -63,7 +63,7 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Agent 上下文工程 配图1](../../assets/images/agent-06.webp)
+![Agent 上下文工程 配图1](../../assets/images/agent-06.png)
 
 ## 参考资料
 

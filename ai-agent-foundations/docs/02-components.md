@@ -55,7 +55,7 @@
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 核心组件 配图1](../../assets/images/agent-07.webp)
+![AI Agent 核心组件 配图1](../../assets/images/agent-07.png)
 
 ![AI Agent 核心组件 配图2](../../assets/images/agent-17.png)
 
