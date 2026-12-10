@@ -46,14 +46,12 @@
 
 为这个 demo 画一张部署图，标出“如果换成真实的向量数据库，哪些类需要改、哪些不需要改”。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI 底层架构 配图1](https://www.runoob.com/wp-content/uploads/2026/05/1632bc97-9f34-43ec-8f6e-9abedf817470-ai-ar.png)
+![AI 底层架构 配图1](../../assets/images/agent-01.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[AI 底层架构](https://www.runoob.com/ai-agent/ai-architecture.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

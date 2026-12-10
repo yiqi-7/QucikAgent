@@ -44,8 +44,3 @@
 2. 两个必须人工批准的动作；
 3. 一条“不得修改”的边界规则。
 
-## 原教程参考
-
-- 原文：[AI Agent 垂直应用场景](https://www.runoob.com/ai-agent/vertical-applications.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

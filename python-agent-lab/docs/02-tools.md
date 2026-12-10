@@ -50,16 +50,14 @@
 1. 添加 `weather_lookup(city)` mock，并让规划器在问题含“天气”时选择它。
 2. 给 `call()` 增加参数校验：缺少必填字段时抛出明确错误。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![工具调用 配图1](https://www.runoob.com/wp-content/uploads/2026/02/runoob-funcall-runoob-scaled.png)
+![工具调用 配图1](../../assets/images/agent-31.png)
 
-![工具调用 配图2](https://www.runoob.com/wp-content/uploads/2026/02/runoob-funcall-runoob-2-scaled.png)
+![工具调用 配图2](../../assets/images/agent-30.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[工具调用](https://www.runoob.com/ai-agent/ai-agent-function-calling.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

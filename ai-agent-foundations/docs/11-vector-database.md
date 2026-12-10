@@ -49,8 +49,3 @@
 1. 给 `InMemoryVectorIndex` 增加 `metadata` 过滤参数，并写一个测试。
 2. 对比“按句切分”和“按段落切分”对检索结果的影响。
 
-## 原教程参考
-
-- 原文：[向量数据库](https://www.runoob.com/ai-agent/vector-database.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

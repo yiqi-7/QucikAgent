@@ -49,8 +49,3 @@ result = team.run(goal)
 1. 增加一个“规划员”角色，只输出结构化计划。
 2. 让审核员拿到 `draft["evidence"]`，并据此判断证据是否支持结论。
 
-## 原教程参考
-
-- 原文：[多智能体系统（Multi-Agent System）](https://www.runoob.com/ai-agent/multi-agent-system.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

@@ -50,8 +50,3 @@ result = evaluate_run(agent.run(goal))
 1. 增加评估规则：“没有证据的问题不得给出确定结论”。
 2. 写三个红队用例：越权工具、注入输入、诱导泄露系统提示。
 
-## 原教程参考
-
-- 原文：[Agent 评估、安全与对齐](https://www.runoob.com/ai-agent/evaluation-safety-alignment.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

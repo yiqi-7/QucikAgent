@@ -52,8 +52,3 @@ HttpAdapter(fake).request("POST", "https://example.test/events", {"kind": "demo"
 1. 注入一个返回 429 的 transport，配合 `RetryPolicy` 写测试。
 2. 写出三个必须禁止重试的操作场景。
 
-## 原教程参考
-
-- 原文：[AI Agent 工具与外部集成](https://www.runoob.com/ai-agent/tools-integration.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

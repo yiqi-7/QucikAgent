@@ -44,14 +44,15 @@ key 只从环境变量读取，不写入仓库；`.env` 已在 `.gitignore` 中�
 1. 先读 `ai-agent-foundations`，理解 Agent、LLM、Token、提示词、推理规划、向量数据库、RAG、上下文工程和 Agent 架构。
 2. 再进入 `python-agent-lab`，按章节依次实现 Agent loop、工具调用、记忆、规划、RAG、多 Agent、评估安全和生产化。
 
-每章文档都包含核心概念、本项目代码入口、练习，以及参考配图与出处链接。
+每章文档都包含核心概念、本项目代码入口、练习和配图；配图已随仓库保存在 `assets/images/`，离线可查看。
 
 ## 目录结构
 
 ```
 QucikAgent/
 ├── README.md
-├── AI_AGENT_LEARNING_PROJECTS.md   # 迁移说明与上传指引
+├── AI_AGENT_LEARNING_PROJECTS.md   # 项目说明与使用指引
+├── assets/images/                  # 文档配图（本地保存）
 ├── ai-agent-foundations/
 │   ├── docs/                       # 14 章理论文档
 │   ├── src/agent_foundations/      # 教学实现与 OpenAI 兼容适配器
@@ -66,8 +67,8 @@ QucikAgent/
 
 ## 说明
 
-- 文档与代码是面向学习的重新组织与原创示例，不是原网页的逐字复制。
-- 每章文末的“参考”部分给出了相关页面和配图链接，便于对照阅读。
+- 文档与代码是面向学习的重新组织与示例，不是任何外部网页的逐字复制。
+- 文档中的配图已下载到仓库，使用相对路径引用，不依赖外部站点。
 - 两个项目均为教学骨架，默认 demo 使用确定性 mock，不等同于生产级 tokenizer、向量数据库或安全方案。
 
 ## 开源协议

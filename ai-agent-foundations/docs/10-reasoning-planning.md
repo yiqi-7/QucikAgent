@@ -44,8 +44,3 @@
 1. 为问题“比较两种向量数据库的取舍”写一份 5 步计划，并标注每步的成功判据。
 2. 给 `SimplePlanner` 增加一个步骤：当问题包含“比较”时，要求列出对比维度。
 
-## 原教程参考
-
-- 原文：[推理与规划](https://www.runoob.com/ai-agent/reasoning-planning.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

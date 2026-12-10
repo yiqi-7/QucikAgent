@@ -57,22 +57,20 @@ Agent 常需要模型输出可解析的内容。示例：
 1. 写一个要求 JSON 输出的提示词模板，并为格式错误定义回退行为。
 2. 构造一个提示词注入输入，观察 `PromptTemplate` 是否会拦截。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![提示词工程 配图1](https://www.runoob.com/wp-content/uploads/2025/12/prompt-engineering-runoob-1.svg)
+![提示词工程 配图1](../../assets/images/agent-24.svg)
 
-![提示词工程 配图2](https://www.runoob.com/wp-content/uploads/2025/12/prompt-engineering-runoob-2.svg)
+![提示词工程 配图2](../../assets/images/agent-25.svg)
 
-![提示词工程 配图3](https://www.runoob.com/wp-content/uploads/2025/12/prompt-engineering-runoob-3.svg)
+![提示词工程 配图3](../../assets/images/agent-26.svg)
 
-![提示词工程 配图4](https://www.runoob.com/wp-content/uploads/2025/12/prompt-engineering-runoob-4.svg)
+![提示词工程 配图4](../../assets/images/agent-27.svg)
 
-![提示词工程 配图5](https://www.runoob.com/wp-content/uploads/2025/12/prompt-engineering-runoob-5.svg)
+![提示词工程 配图5](../../assets/images/agent-28.svg)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[提示词工程](https://www.runoob.com/ai-agent/prompt-engineering.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

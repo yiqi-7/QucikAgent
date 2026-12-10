@@ -52,8 +52,3 @@ index.retrieve("如何处理退款？", top_k=2)
 1. 让 `retrieve` 支持 `topic` 过滤，并补一个测试。
 2. 构造一个“没有相关片段”的问题，确认证据为空且回答明确说明信息不足。
 
-## 原教程参考
-
-- 原文：[Python 实现 RAG 与知识检索](https://www.runoob.com/ai-agent/python-rag.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

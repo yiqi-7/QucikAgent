@@ -59,14 +59,12 @@
 
 设计三档优先级（安全规则、当前目标、历史闲聊），写出你会在什么条件下丢弃哪一档，并说明理由。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Agent 上下文工程 配图1](https://www.runoob.com/wp-content/uploads/2026/05/7b17136f-4dd7-4e53-9713-d2d86df536ac.webp)
+![Agent 上下文工程 配图1](../../assets/images/agent-06.webp)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[Agent 上下文工程](https://www.runoob.com/ai-agent/agent-context-engineering.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

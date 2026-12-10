@@ -61,8 +61,3 @@ python-agent-lab "问题"
 1. 设置 `AI_MODEL` 但不设置 key，观察 CLI 的行为并解释原因。
 2. 写出你会如何把密钥从环境变量迁移到密钥管理服务。
 
-## 原教程参考
-
-- 原文：[Python 智能体环境配置](https://www.runoob.com/ai-agent/ai-agent-python-setup.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

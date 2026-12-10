@@ -61,20 +61,18 @@ Agent = 模型（会想） + 状态（记得住） + 决策循环（会推进）
 1. 把 demo 的问题改成“介绍 Agent 的核心组件”，对比计划步骤是否变化。
 2. 写出你日常工作中一个“重复但步骤不固定”的任务，判断它更适合固定工作流还是 Agent。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 简介 配图1](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-intro-1.svg)
+![AI Agent 简介 配图1](../../assets/images/agent-11.svg)
 
-![AI Agent 简介 配图2](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-intro-2.svg)
+![AI Agent 简介 配图2](../../assets/images/agent-12.svg)
 
-![AI Agent 简介 配图3](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-tutorial-runoob.svg)
+![AI Agent 简介 配图3](../../assets/images/agent-16.svg)
 
-![AI Agent 简介 配图4](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-2-runoob-scaled.png)
+![AI Agent 简介 配图4](../../assets/images/agent-08.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[AI Agent 简介](https://www.runoob.com/ai-agent/ai-agent-intro.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

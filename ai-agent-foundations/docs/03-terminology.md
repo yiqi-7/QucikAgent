@@ -67,14 +67,12 @@
 
 用自己的话写 100 字以内的解释：什么是 RAG？它与“把文档粘进提示词”有什么区别？
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 术语 配图1](https://www.runoob.com/wp-content/uploads/2026/06/722b9aa7-350d-46f9-9bd3-5157dd6a0f18.webp)
+![AI Agent 术语 配图1](../../assets/images/agent-05.webp)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[AI Agent 术语](https://www.runoob.com/ai-agent/ai-terminology.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

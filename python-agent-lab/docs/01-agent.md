@@ -65,16 +65,14 @@ python examples\run_demo.py
 1. 写一个 `ModelProvider` 实现，返回固定 JSON 字符串，替换 `DeterministicModel`。
 2. 给 `run()` 增加 `latency_ms` 字段并写测试。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Python 实现 AI Agent 配图1](https://www.runoob.com/wp-content/uploads/2025/12/45e02c98-38e4-449d-bc82-e6645312e614.webp)
+![Python 实现 AI Agent 配图1](../../assets/images/agent-02.webp)
 
-![Python 实现 AI Agent 配图2](https://www.runoob.com/wp-content/uploads/2025/12/bd43d684-a6db-4b22-b230-12471eb397b4.png)
+![Python 实现 AI Agent 配图2](../../assets/images/agent-18.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[Python 实现 AI Agent](https://www.runoob.com/ai-agent/python-ai-agent.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

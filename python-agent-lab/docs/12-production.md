@@ -40,8 +40,3 @@
 1. 给每次 `run()` 增加 `trace_id`，记录模型耗时与工具耗时。
 2. 设计一个灰度方案：新提示词只在 5% 流量生效，并可回滚。
 
-## 原教程参考
-
-- 原文：[AI Agent 生产部署与工程化](https://www.runoob.com/ai-agent/production-deployment.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

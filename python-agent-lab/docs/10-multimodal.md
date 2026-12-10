@@ -49,8 +49,3 @@ MediaInput("img-001", "image/png", "s3://bucket/a.png", width=800, height=600)
 1. 为音频增加 `duration_seconds`，并设定“超过 10 分钟拒绝处理”的规则。
 2. 设计缓存键：用哪些字段组合可以避免重复处理同一张图？
 
-## 原教程参考
-
-- 原文：[多模态 Agent](https://www.runoob.com/ai-agent/multimodal-agent.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

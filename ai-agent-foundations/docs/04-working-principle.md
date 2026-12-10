@@ -66,16 +66,14 @@ ReAct 的典型轨迹：
 1. 给 `AgentDemo` 增加一个 `max_steps` 参数，超过就返回部分结果。
 2. 思考：工具返回错误时，应该“重试、换工具、还是询问用户”？给出你的判断标准。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 工作原理 配图1](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-core-runoob-3-scaled.png)
+![AI Agent 工作原理 配图1](../../assets/images/agent-10.png)
 
-![AI Agent 工作原理 配图2](https://www.runoob.com/wp-content/uploads/2026/02/68040279-910a-4bf9-8f0b-8b7bd88138c2.webp)
+![AI Agent 工作原理 配图2](../../assets/images/agent-03.webp)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[AI Agent 工作原理](https://www.runoob.com/ai-agent/ai-agent-working-principle.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

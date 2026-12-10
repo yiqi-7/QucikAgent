@@ -46,18 +46,16 @@ Agent 的应对方式：**用检索提供依据，用工具获取实时数据，
 1. 解释为什么“把文档全部粘进提示词”不等于 RAG。
 2. 列出两个模型输出不可信的典型场景，并写出对应的守卫措施。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![大语言模型基础 配图1](https://www.runoob.com/wp-content/uploads/2026/02/runoob-llm-work.png)
+![大语言模型基础 配图1](../../assets/images/agent-32.png)
 
-![大语言模型基础 配图2](https://www.runoob.com/wp-content/uploads/2026/02/d689a96f-f89a-4a55-83d7-fe5aa789d836.png)
+![大语言模型基础 配图2](../../assets/images/agent-22.png)
 
-![大语言模型基础 配图3](https://www.runoob.com/wp-content/uploads/2026/02/llm-runoob-transf-scaled.png)
+![大语言模型基础 配图3](../../assets/images/agent-23.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[大语言模型基础](https://www.runoob.com/ai-agent/ai-agent-llm.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

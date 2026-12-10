@@ -43,8 +43,3 @@ class Planner:
 1. 为“计算并解释”分别产生检索、工具、回答步骤。
 2. 给 `PlanStep` 增加 `success_criteria` 字段，并更新所有构造点与测试。
 
-## 原教程参考
-
-- 原文：[Python 实现推理与规划](https://www.runoob.com/ai-agent/python-reasoning-planning.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

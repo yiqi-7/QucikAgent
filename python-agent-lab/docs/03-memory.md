@@ -51,18 +51,16 @@
 1. 为 `facts` 增加时间戳字段，并在 `recall` 时返回是否过期。
 2. 设计“用户要求删除记忆”的接口与测试。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![记忆系统 配图1](https://www.runoob.com/wp-content/uploads/2026/02/ai-agent-memory-system-design-runoob-1.svg)
+![记忆系统 配图1](../../assets/images/agent-13.svg)
 
-![记忆系统 配图2](https://www.runoob.com/wp-content/uploads/2026/02/ai-agent-memory-system-design-runoob-2.svg)
+![记忆系统 配图2](../../assets/images/agent-14.svg)
 
-![记忆系统 配图3](https://www.runoob.com/wp-content/uploads/2026/02/ai-agent-memory-system-design-runoob-3.svg)
+![记忆系统 配图3](../../assets/images/agent-15.svg)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[记忆系统](https://www.runoob.com/ai-agent/ai-agent-memory-system-design.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

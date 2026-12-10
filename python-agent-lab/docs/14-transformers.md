@@ -52,14 +52,12 @@ class TransformersProvider:
 1. 写一个 `TransformersProvider` 的输入输出契约测试（用假 tokenizer/model）。
 2. 设计无 GPU 时的降级方案。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![Hugging Face Transformers 配图1](https://www.runoob.com/wp-content/uploads/2026/05/runoob-cf08ae6f-a6fc-4a1b-8977-364df.png)
+![Hugging Face Transformers 配图1](../../assets/images/agent-29.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[Hugging Face Transformers](https://www.runoob.com/ai-agent/hugging-face-transformers.html)
-- 栏目：[Python 实现智能体](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

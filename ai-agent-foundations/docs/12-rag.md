@@ -48,8 +48,3 @@ RAG（Retrieval-Augmented Generation，检索增强生成）在生成前先检�
 1. 让每个片段带上来源 URL 或文档版本，并要求回答引用 id。
 2. 设计一个评估用例：给出问题和期望来源，判断检索是否命中。
 
-## 原教程参考
-
-- 原文：[RAG 与知识检索](https://www.runoob.com/ai-agent/retrieval-augmented-generation.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。

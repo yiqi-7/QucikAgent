@@ -47,16 +47,14 @@
 1. 为图片问答设计一个 observation schema，至少包含来源、大小、哈希和处理状态。
 2. 设计一条规则：什么样的媒体输入应当被拒绝？
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![大模型多模态 配图1](https://www.runoob.com/wp-content/uploads/2026/06/7229d673-75b7-489d-a30e-bcaca789bf80.webp)
+![大模型多模态 配图1](../../assets/images/agent-04.webp)
 
-![大模型多模态 配图2](https://www.runoob.com/wp-content/uploads/2026/06/cat-cartoon.webp)
+![大模型多模态 配图2](../../assets/images/agent-20.webp)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[大模型多模态](https://www.runoob.com/ai-agent/llm-multimodal.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。

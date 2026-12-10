@@ -51,18 +51,16 @@
 1. 画出一次 `AgentDemo.answer()` 调用中，上述六个部件各自被触发的顺序。
 2. 假设去掉 `ToolRegistry` 的白名单，会发生什么？请写出两个风险。
 
-## 原教程配图
+## 配图
 
-> 图片托管在原教程站点，若无法加载请直接打开下方原文链接查看。
+> 图片已随仓库保存于 `assets/images/`，离线可查看。
 
-![AI Agent 核心组件 配图1](https://www.runoob.com/wp-content/uploads/2025/12/agent-components.webp)
+![AI Agent 核心组件 配图1](../../assets/images/agent-07.webp)
 
-![AI Agent 核心组件 配图2](https://www.runoob.com/wp-content/uploads/2025/12/AI-runoob-2333Agent.png)
+![AI Agent 核心组件 配图2](../../assets/images/agent-17.png)
 
-![AI Agent 核心组件 配图3](https://www.runoob.com/wp-content/uploads/2025/12/ai-agent-core-runoob-2.png)
+![AI Agent 核心组件 配图3](../../assets/images/agent-09.png)
 
-## 原教程参考
+## 参考资料
 
-- 原文：[AI Agent 核心组件](https://www.runoob.com/ai-agent/ai-agent-core.html)
-- 栏目：[AI Agent 教程](https://www.runoob.com/ai-agent/ai-agent-tutorial.html)
-- 说明：本文档为本学习项目的重新组织与示例，不是原站逐字复制。
+- 本文档为本学习项目的重新组织与示例，配图已本地保存。
