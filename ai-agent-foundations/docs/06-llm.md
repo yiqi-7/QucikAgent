@@ -135,8 +135,6 @@ svg {
 
 简单来说，大语言模型是一个经过海量文本数据训练的深度学习模型，它能够理解和生成人类语言。大语言模型通过分析互联网上的海量文本，学习语言的统计规律，当收到输入时，根据学到的规律生成最合理的续写。
 
-![配图](../../assets/images/agent-61.png)
-
 我们可以把大语言模型想象成一个**极其用功、记忆力超群的学生**：
 
 - **学习阶段（训练）**：它阅读了互联网上几乎所有公开的文本——书籍、文章、网页、代码等（数据量可达万亿单词级别）。在这个过程中，它不是在背诵，而是在学习一套极其复杂的语言规律。
@@ -154,8 +152,6 @@ svg {
 
 
 下图展示了 LLM 逐词生成文本的过程——它每次只预测一个词，然后将这个新词纳入输入，继续预测下一个词，如此循环直到生成完整回答：
-
-![配图](../../assets/images/agent-57.png)
 
 动画演示：
 
@@ -662,8 +658,6 @@ Transformer 的工作方式与此类似，它的核心流程分为三个阶段�
 - **生成与循环**：模型基于对所有词的理解，计算出概率分布，预测下一个最可能出现的词。选中并输出这个词后，将其作为新的输入，重复整个过程，直到生成完整回答。
 
 
-![配图](../../assets/images/agent-58.png)
-
 自注意力机制是 Transformer 最关键的创新。以句子"苹果的手机它的电池很大"为例，当模型处理它这个词时，自注意力机制会帮助模型判断它与苹果和手机高度相关。下图展示了这一过程中的注意力权重分布：
 
 自注意力机制示意图
@@ -890,16 +884,11 @@ except Exception as e:
 
 我们可以先使用阿里云主账号访问百炼模型服务平台：[https://bailian.console.aliyun.com/](https://bailian.console.aliyun.com/cn-beijing/?userCode=i5mn5r7m&tab=globalset#/efm/api_key)，然后点击右上角登录，登录成功后点击右上角的齿轮⚙️图标，选择 API key，然后复制 API key，如果没有也可以创建 API key：
 
-![配图](../../assets/images/agent-33.png)
-
-![配图](../../assets/images/agent-35.png)
-
 开通阿里云百炼不会产生费用，仅模型调用（超出免费额度后）、模型部署、模型调优会产生相应计费。
 
 现在要使用 API，都需要按 token 来计费，还好都不贵，我们可以先购买个最便宜的包：[阿里云百炼大模型服务平台](https://www.aliyun.com/minisite/goods?userCode=i5mn5r7m)。
 
 [
-![配图](../../assets/images/agent-34.png)
 ](https://www.aliyun.com/minisite/goods?userCode=i5mn5r7m)
 
 也可以直接使用百炼与方舟的 Coding Plan 套餐：[https://www.runoob.com/claude-code/coding-plan.html](https://www.runoob.com/claude-code/coding-plan.html)。
@@ -1039,6 +1028,13 @@ if __name__ == '__main__':
 
 ---
 
+![配图1](../../assets/images/img-29.png)
+![配图2](../../assets/images/img-25.png)
+![配图3](../../assets/images/img-26.png)
+![配图4](../../assets/images/img-01.png)
+![配图5](../../assets/images/img-03.png)
+![配图6](../../assets/images/img-02.png)
+
 # 延伸阅读：学习笔记
 
 ## 06 大语言模型基础
@@ -1092,12 +1088,6 @@ Agent 的应对方式：**用检索提供依据，用工具获取实时数据，
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![大语言模型基础 配图1](../../assets/images/agent-32.png)
-
-![大语言模型基础 配图2](../../assets/images/agent-22.png)
-
-![大语言模型基础 配图3](../../assets/images/agent-23.png)
 
 ## 参考资料
 

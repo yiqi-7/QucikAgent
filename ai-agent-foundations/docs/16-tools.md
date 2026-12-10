@@ -23,8 +23,6 @@ Function Calling 为 LLM 提供了双手，让它能够突破自身限制，执�
 
 Function Calling 的基本流程如下：
 
-![配图](../../assets/images/agent-60.png)
-
 ### 核心概念
 
 - **工具定义**：描述一个工具的功能、参数和返回值
@@ -666,8 +664,6 @@ else:
 
 ### 参数提取与验证的完整流程
 
-![配图](../../assets/images/agent-59.png)
-
 ### 参数修正策略
 
 当参数验证失败时，可以采取以下策略：
@@ -948,6 +944,9 @@ print(response)
 
 ---
 
+![配图1](../../assets/images/img-28.png)
+![配图2](../../assets/images/img-27.png)
+
 # 延伸阅读：学习笔记
 
 ## 02 工具调用
@@ -1005,10 +1004,6 @@ print(response)
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![工具调用 配图1](../../assets/images/agent-31.png)
-
-![工具调用 配图2](../../assets/images/agent-30.png)
 
 ## 参考资料
 

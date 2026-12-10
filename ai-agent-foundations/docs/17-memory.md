@@ -204,8 +204,6 @@ class LongTermMemory:
 
 一个完整的记忆系统通常同时包含短期和长期记忆：
 
-![配图](../../assets/images/agent-53.png)
-
 ## 对话历史管理
 
 有效的对话历史管理是确保 AI Agent 能够进行连贯、有意义对话的关键。LLM 的上下文长度有限，需要智能地管理哪些历史信息应该保留、哪些可以丢弃。
@@ -493,8 +491,6 @@ class SmartHistorySelector:
 
 
 ### 向量数据库的工作流程
-
-![配图](../../assets/images/agent-54.png)
 
 ### 使用向量数据库实现长期记忆
 
@@ -1250,8 +1246,6 @@ class ClusterBasedCompressor:
 
 一个完整的记忆系统应该管理记忆的整个生命周期：
 
-![配图](../../assets/images/agent-55.png)
-
 ```
 class MemoryLifecycleManager:
 
@@ -1384,6 +1378,10 @@ class MemoryLifecycleManager:
 
 ---
 
+![配图1](../../assets/images/img-21.svg)
+![配图2](../../assets/images/img-22.svg)
+![配图3](../../assets/images/img-23.svg)
+
 # 延伸阅读：学习笔记
 
 ## 03 记忆系统
@@ -1442,12 +1440,6 @@ class MemoryLifecycleManager:
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![记忆系统 配图1](../../assets/images/agent-13.png)
-
-![记忆系统 配图2](../../assets/images/agent-14.png)
-
-![记忆系统 配图3](../../assets/images/agent-15.png)
 
 ## 参考资料
 

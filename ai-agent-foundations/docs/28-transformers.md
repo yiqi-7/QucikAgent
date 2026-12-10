@@ -115,8 +115,6 @@ Hugging Face Transformers 是目前最流行的开源 NLP / AI 库，提供数�
 
 ### 整体架构：Encoder-Decoder
 
-![配图](../../assets/images/agent-65.png)
-
 ### 三大模型家族
 
   三大模型家族：架构 x 适用场景 x 代表模型
@@ -1232,6 +1230,8 @@ model = get_peft_model(model, config)
 
 ---
 
+![配图1](../../assets/images/img-33.png)
+
 # 延伸阅读：学习笔记
 
 ## 14 Hugging Face Transformers
@@ -1291,8 +1291,6 @@ class TransformersProvider:
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![Hugging Face Transformers 配图1](../../assets/images/agent-29.png)
 
 ## 参考资料
 

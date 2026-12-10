@@ -25,8 +25,6 @@ AI Agent 则在模型基础上结合工具调用、任务状态管理和执行�
 
 对于简单任务，Agent 可能不需要复杂的规划系统或长期记忆；对于多步骤任务，则需要保存任务状态，以便根据执行结果继续工作。
 
-![配图](../../assets/images/agent-41.png)
-
 ## AI Agent 的类型
 
 Agent 并不都是通过大语言模型实现的。在人工智能研究中，智能体可以根据决策机制和系统架构分为不同类型。
@@ -163,8 +161,6 @@ def calculate_total(price, quantity, discount):
 为了方便初学者理解，我们先使用普通 Python 函数分别模拟感知、决策、行动和记忆模块，再将它们组合成一个可以运行的程序。
 
 **注意：**下面的基础示例使用关键词匹配进行决策，没有连接真正的大语言模型，因此属于 Agent 工作流程的教学模拟，而不是完整的 LLM Agent。
-
-![配图](../../assets/images/agent-52.png)
 
 ### 1、感知模块
 
@@ -774,6 +770,9 @@ AI Agent 的工作原理可以概括为：接收任务、分析任务、选择�
 
 ---
 
+![配图1](../../assets/images/img-09.png)
+![配图2](../../assets/images/img-20.png)
+
 # 延伸阅读：学习笔记
 
 ## 04 AI Agent 工作原理
@@ -847,10 +846,6 @@ ReAct 的典型轨迹：
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![AI Agent 工作原理 配图1](../../assets/images/agent-10.png)
-
-![AI Agent 工作原理 配图2](../../assets/images/agent-03.png)
 
 ## 参考资料
 

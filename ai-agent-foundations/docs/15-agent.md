@@ -16,8 +16,6 @@
 
 其核心工作流程是一个经典的 **感知-思考-行动** 循环，如下图所示：
 
-![配图](../../assets/images/agent-36.png)
-
 ## 简单的测试案例
 
 ```
@@ -346,8 +344,6 @@ if __name__ == "__main__":
 我们将构建一个 **任务规划助手**。它的目标是：根据用户给出的一个复杂任务（例如：我想去旅行），自动将其分解成一系列有序的、可执行的具体步骤。
 
 目录结构如下：
-
-![配图](../../assets/images/agent-45.png)
 
 ### 第一步：搭建智能大脑
 
@@ -971,6 +967,9 @@ if __name__ == "__main__":
 
 ---
 
+![配图1](../../assets/images/img-04.png)
+![配图2](../../assets/images/img-13.png)
+
 # 延伸阅读：学习笔记
 
 ## 01 Python 实现 AI Agent
@@ -1043,10 +1042,6 @@ python examples\run_demo.py
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![Python 实现 AI Agent 配图1](../../assets/images/agent-02.png)
-
-![Python 实现 AI Agent 配图2](../../assets/images/agent-18.png)
 
 ## 参考资料
 

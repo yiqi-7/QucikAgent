@@ -51,8 +51,6 @@
 
 模型支持的模态越多，能力就越接近人，这也是为什么所有头部实验室都在把文字模型升级为多模态模型。
 
-![配图](../../assets/images/agent-66.png)
-
 ## 三、多模态大模型的发展过程
 
 从只能处理文字，到能看、能听、能输出视频，多模态大模型经历了三个清晰的阶段。
@@ -460,7 +458,6 @@ pip install openai
 在 multimodal-demo 目录下上传一张图片 cat-cartoon.webp，图片如下（可以右击保存下来测试）：
 
 [
-![配图](../../assets/images/agent-68.png)
 ](../../assets/images/agent-68.png)
 
 ### 8.2 编写调用代码
@@ -824,6 +821,9 @@ if __name__ == "__main__":
 
 ---
 
+![配图1](../../assets/images/img-34.png)
+![配图2](../../assets/images/img-36.png)
+
 # 延伸阅读：学习笔记
 
 ## 07 大模型多模态
@@ -878,10 +878,6 @@ if __name__ == "__main__":
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![大模型多模态 配图1](../../assets/images/agent-04.png)
-
-![大模型多模态 配图2](../../assets/images/agent-20.png)
 
 ## 参考资料
 

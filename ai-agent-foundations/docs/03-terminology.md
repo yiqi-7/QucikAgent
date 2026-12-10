@@ -6,8 +6,6 @@ AI Agent
 
 由 Artificial Intelligence（人工智能）和 Agent（智能体）组成。
 
-![配图](../../assets/images/agent-67.png)
-
 ### 一、编程范式（Coding Paradigm）
 
 | 术语 | 中文 | 核心含义 | 举例（餐厅经营） |
@@ -163,6 +161,8 @@ AI 工程能力正在逐步上移：从控制模型输出，到控制上下文�
 
 ---
 
+![配图1](../../assets/images/img-35.png)
+
 # 延伸阅读：学习笔记
 
 ## 03 AI Agent 术语
@@ -237,8 +237,6 @@ AI 工程能力正在逐步上移：从控制模型输出，到控制上下文�
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![AI Agent 术语 配图1](../../assets/images/agent-05.png)
 
 ## 参考资料
 

@@ -101,8 +101,6 @@
 
 提示词工程（Prompt Engineering）就是一门关于如何构造和精炼你的提示词的艺术和科学，目的是最大化 AI 模型的性能，让它产出更符合你需求的、高质量的输出。
 
-![配图](../../assets/images/agent-46.png)
-
 **简单来说，提示词工程是一个与 AI 高效沟通的技巧。**
 
 - **提示词（Prompt）：**就是你输入给 AI 模型（比如大型语言模型 LLM，如 GPT-4 或 Gemini）的指令、问题、或文本输入。
@@ -233,8 +231,6 @@
 | **System（系统提示）** | 幕后导演 | 设定 AI 的身份、规则和行为准则，在对话开始前生效 |
 | **User（用户）** | 演员搭档 | 你每次发出的消息，提出任务或问题 |
 | **Assistant（助手）** | AI 演员 | AI 的回复；也可以预填内容，让 AI 从那里继续 |
-
-![配图](../../assets/images/agent-47.png)
 
 **示例：**
 
@@ -478,8 +474,6 @@ Python 中对应的是 AttributeError 或 TypeError……
 | **行为方式** | 怎么沟通，什么风格 | "直接给出结论，避免废话" |
 | **核心立场** | 有什么原则或偏好 | "优先推荐有循证医学支持的方案" |
 
-![配图](../../assets/images/agent-48.png)
-
 ### 常用角色模板
 
 ```
@@ -527,8 +521,6 @@ Python 中对应的是 AttributeError 或 TypeError……
 ```
 
 如果指令和数据混在一起，AI 可能无法分辨哪些是你的指令、哪些是数据内容。这既会导致逻辑混乱，在开放应用中还存在**安全风险**（即提示词注入攻击）。
-
-![配图](../../assets/images/agent-49.png)
 
 ### XML 标签：最简单的解决方案
 
@@ -727,8 +719,6 @@ messages = [
 
 并说明主要理由。
 ```
-
-![配图](../../assets/images/agent-50.png)
 
 ### 三种触发思维链的方式
 
@@ -1356,8 +1346,6 @@ AI 需要知道哪些背景信息？
 ⑤ 回到 ②，再次测试
 ```
 
-![配图](../../assets/images/agent-51.png)
-
 ### 一个真实的迭代过程
 
 **第一轮**
@@ -1521,6 +1509,13 @@ System: 你是一位……
 
 ---
 
+![配图1](../../assets/images/img-14.png)
+![配图2](../../assets/images/img-15.svg)
+![配图3](../../assets/images/img-16.svg)
+![配图4](../../assets/images/img-17.svg)
+![配图5](../../assets/images/img-18.svg)
+![配图6](../../assets/images/img-19.svg)
+
 # 延伸阅读：学习笔记
 
 ## 08 提示词工程
@@ -1585,16 +1580,6 @@ Agent 常需要模型输出可解析的内容。示例：
 ## 配图
 
 > 图片已随仓库保存于 `assets/images/`，离线可查看。
-
-![提示词工程 配图1](../../assets/images/agent-24.png)
-
-![提示词工程 配图2](../../assets/images/agent-25.png)
-
-![提示词工程 配图3](../../assets/images/agent-26.png)
-
-![提示词工程 配图4](../../assets/images/agent-27.png)
-
-![提示词工程 配图5](../../assets/images/agent-28.png)
 
 ## 参考资料
 
